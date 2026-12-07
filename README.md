@@ -49,7 +49,7 @@ Healthy output: nothing, exit code 0. Manual test: install the script, search on
 
 ## Configuration
 
-No settings. To change the filter, edit `SITE` in the script. Note that `SITE.replace('.', '\.')` escapes only the first dot and no other regex characters, so a value like `site:news.ycombinator.com` matches imperfectly until that escape is fixed. To move the button, edit the `style` object in `button()`.
+No settings. To change the filter, edit `SITE` in the script. Note that `SITE.replace('.', '\\.')` escapes only the first dot and no other regex characters, so a value like `site:news.ycombinator.com` matches imperfectly until that escape is fixed. To move the button, edit the `style` object in `button()`.
 
 ## Project layout
 
