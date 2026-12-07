@@ -36,3 +36,23 @@ MIT.
 ## Install
 
 [![Install](https://img.shields.io/badge/install-userscript-blue)](https://raw.githubusercontent.com/chirag127/search-reddit-button-userscript/main/search-reddit-button.user.js)
+
+## Test
+
+No test suite or package manifest exists. Syntax check:
+
+```sh
+node --check search-reddit-button.user.js
+```
+
+Healthy output: nothing, exit code 0. Manual test: install the script, search on Google, and click the button.
+
+## Configuration
+
+No settings. To change the filter, edit `SITE` in the script. To move the button, edit the `style` object in `button()`.
+
+## Project layout
+
+- `search-reddit-button.user.js` - the whole userscript (metadata block and code).
+- `okf/` - knowledge bundle (architecture, commands, decisions).
+- `LICENSE` - MIT.
